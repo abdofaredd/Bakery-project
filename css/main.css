@@ -1,0 +1,83 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.home {
+  background-image: url(../image/drew-coffman-1872.jpg);
+  height: 100vh;
+  background-size: 100% 100%;
+  overflow: auto;
+}
+.home-cap {
+  margin-top: 50px;
+  color: white;
+  text-align: center;
+}
+ 
+.nav-logo {
+    margin-top: 10px;
+  width: 13%;
+  float: left;
+}
+.nav-logo img {
+  width: 100%;
+}
+.nav-links {
+    width: 85%;
+}
+.nav-links ul {
+    margin-top: 10px;
+
+  float: right;
+}
+.nav-links ul li {
+    padding: 15px;
+    list-style: none;
+  float: left; 
+  margin-right: 20px;
+}
+.nav-links ul li a {
+    color: white;
+
+text-decoration: none;
+}
+.clr{
+    clear: both;
+}
+.home-cap P{
+  font-size: 23px;  
+}
+.home-cap h1{
+    font-size: 55px;
+    font-weight: bold;
+    margin: 20px 0;
+
+}
+.home-cap .btn{
+    color: white;
+    padding: 18px;
+    border-radius: 5px;
+    font-size: 15px;
+    margin: 20px 5px ;
+
+  
+}
+.home-cap .btn1{
+    background-color: #8e7754;
+    border-width: 0;
+    
+}
+.home-cap .btn2{
+    background-color: transparent;
+    border: 2px solid white ;
+}
+.scroll{
+    width: 35px;
+    height: 45px;
+    border: 3px solid white;
+    border-radius:40% ;
+    margin: auto;
+    margin-top: 40px;
+  
+}
